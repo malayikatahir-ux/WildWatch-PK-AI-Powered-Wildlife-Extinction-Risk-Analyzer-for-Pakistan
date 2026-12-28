@@ -1,5 +1,19 @@
 # WildWatch PK | AI-Powered Wildlife Extinction Risk Analyzer for Pakistan
 
+## Project guide
+
+Start with the data exploration notebook, then follow load_and_train in the Python app. Feature importance describes model behaviour, not a causal claim about extinction.
+
+[wildwatch_pk.py](wildwatch_pk.py) · [animal_dataset.csv](animal_dataset.csv) · [Open notebook](WildWatchPK.ipynb) · [WildWatch_PK_Report (2).pdf](WildWatch_PK_Report%20%282%29.pdf)
+
+<details open>
+<summary>Saved notebook output</summary>
+
+![WildWatch PK notebook output](docs/portfolio-output.png)
+
+</details>
+
+
 ## Overview
 
 WildWatch PK is an end-to-end Machine Learning project designed to analyze wildlife population trends and identify species that may be at risk of extinction in Pakistan.
